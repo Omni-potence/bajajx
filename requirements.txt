@@ -5,7 +5,9 @@ google-generativeai
 faiss-cpu
 numpy
 requests
-unstructured[pdf]
 langchain
 python-dotenv
-pdfplumber
+pymupdf
+pytesseract
+Pillow
+tiktoken
