@@ -9,3 +9,5 @@ unstructured[pdf]
 langchain
 python-dotenv
 pdfplumber
+
+mkital talhan
